@@ -44,7 +44,7 @@ async def log_requests(request: Request, call_next):
 @app.get("/work")
 def work(n: int):
     return {
-        "email": "YOUR_EMAIL",
+        "email": "22f3000233@ds.study.iitm.ac.in",
         "done": n
     }
 
